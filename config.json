@@ -1,0 +1,15 @@
+{
+  "productsKey": "products",
+  "serviceKey": "product.attributes.servicecode",
+  "productFamilyKey": "product.productFamily",
+  "additionalFields": ["product.attributes.*"],
+  "tableNameMappings": {
+    "AmazonRDS": "amazonrds",
+    "AWSDataTransfer": "awsdatatransfer"
+  },
+  "fixedColumns": [
+    {"name": "sku", "path": "sku"},
+    {"name": "productFamily", "path": "product.productFamily"},
+    {"name": "service", "path": "product.attributes.servicecode"}
+  ]
+}
